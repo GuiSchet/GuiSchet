@@ -1,6 +1,6 @@
 ### Hi, I'm Guille 👋
 
-I'm a Technical Lead for Data & AI Solutions at Flock IT. I also contribute to open-source Bitcoin observability projects, supported by a grant from [B4OS](https://b4os.dev/), part of the nonprofit [Librería de Satoshi](https://libreriadesatoshi.com/).
+I'm a Technical Lead for Data & AI Solutions at Flock IT. I also contribute to open-source Bitcoin observability projects, supported by a grant from [B4OS](https://b4os.dev/), part of the nonprofit [ISMOS](https://ismos.xyz/) (formerly Librería de Satoshi).
 
 I post monthly progress notes, talks and workshops at **[guischet.xyz](https://guischet.xyz)**.
 

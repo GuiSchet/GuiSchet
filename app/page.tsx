@@ -31,10 +31,10 @@ export default function HomePage() {
             B4OS
           </a>
           , part of the nonprofit{" "}
-          <a href="https://libreriadesatoshi.com/" {...external} className={linkClass}>
-            Librería de Satoshi
-          </a>
-          .
+          <a href="https://ismos.xyz/" {...external} className={linkClass}>
+            ISMOS
+          </a>{" "}
+          (formerly Librería de Satoshi).
         </p>
         <p className="text-muted-foreground">
           Here I post monthly progress on my projects and the material from the talks and workshops
